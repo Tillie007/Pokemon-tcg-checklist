@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-30T15:16:14.675471+00:00",
+  "updatedAt": "2026-12-01T22:31:23.249259+00:00",
   "productRows": 75965,
-  "priceRows": 81162,
+  "priceRows": 81191,
   "usableProducts": 75965,
-  "priceMapIds": 81162,
+  "priceMapIds": 81191,
   "matchedCards": 11713,
   "pricedCards": 11713,
   "samplePriceKeys": [
@@ -101,8 +101,8 @@
       "priceGuides": "list"
     }
   },
-  "priceCacheSizeChars": 15952630,
-  "priceCacheFirst500Chars": "{\"version\":1,\"createdAt\":\"2026-11-29T02:46:47+0100\",\"priceGuides\":[{\"idProduct\":271439,\"idCategory\":52,\"avg\":153.5,\"low\":130,\"trend\":199.31,\"avg1\":null,\"avg7\":null,\"avg30\":null,\"avg-holo\":null,\"low-holo\":null,\"trend-holo\":3.93,\"avg1-holo\":null,\"avg7-holo\":null,\"avg30-holo\":null},{\"idProduct\":271440,\"idCategory\":53,\"avg\":2103,\"low\":3600,\"trend\":2239.24,\"avg1\":null,\"avg7\":null,\"avg30\":null,\"avg-holo\":null,\"low-holo\":null,\"trend-holo\":178.28,\"avg1-holo\":null,\"avg7-holo\":null,\"avg30-holo\":null},{\"id",
+  "priceCacheSizeChars": 15963142,
+  "priceCacheFirst500Chars": "{\"version\":1,\"createdAt\":\"2026-12-01T02:41:16+0100\",\"priceGuides\":[{\"idProduct\":271439,\"idCategory\":52,\"avg\":153.5,\"low\":120,\"trend\":199.31,\"avg1\":null,\"avg7\":null,\"avg30\":null,\"avg-holo\":null,\"low-holo\":null,\"trend-holo\":3.93,\"avg1-holo\":null,\"avg7-holo\":null,\"avg30-holo\":null},{\"idProduct\":271440,\"idCategory\":53,\"avg\":2103,\"low\":3600,\"trend\":2239.24,\"avg1\":null,\"avg7\":null,\"avg30\":null,\"avg-holo\":null,\"low-holo\":null,\"trend-holo\":178.28,\"avg1-holo\":null,\"avg7-holo\":null,\"avg30-holo\":null},{\"id",
   "matchTypes": {
     "verified-delta-reign-product": 130,
     "unmatched": 8290,
