@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T03:43:47.761098+00:00",
-  "productRows": 75994,
+  "updatedAt": "2026-12-04T05:08:49.989989+00:00",
+  "productRows": 75999,
   "priceRows": 81191,
-  "usableProducts": 75994,
+  "usableProducts": 75999,
   "priceMapIds": 81191,
-  "matchedCards": 11713,
-  "pricedCards": 11713,
+  "matchedCards": 11712,
+  "pricedCards": 11712,
   "samplePriceKeys": [
     [
       "idProduct",
@@ -107,9 +107,9 @@
     "verified-delta-reign-product": 130,
     "unmatched": 8290,
     "verified-30th-product": 199,
-    "mapped-expansion+unique-prefix-name": 9706,
+    "mapped-expansion+unique-prefix-name": 9705,
     "mapped-expansion+unique-name": 1678,
-    "ambiguous-prefix-name-in-expansion": 610,
+    "ambiguous-prefix-name-in-expansion": 611,
     "ambiguous-name-in-expansion": 179
   },
   "setMappingCandidates": "cardmarket_set_mapping_candidates.csv",
