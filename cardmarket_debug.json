@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T15:07:01.192148+00:00",
-  "productRows": 76067,
+  "updatedAt": "2026-12-08T15:26:18.865935+00:00",
+  "productRows": 76135,
   "priceRows": 81299,
-  "usableProducts": 76067,
+  "usableProducts": 76135,
   "priceMapIds": 81299,
-  "matchedCards": 11712,
-  "pricedCards": 11712,
+  "matchedCards": 11708,
+  "pricedCards": 11708,
   "samplePriceKeys": [
     [
       "idProduct",
@@ -101,15 +101,15 @@
       "priceGuides": "list"
     }
   },
-  "priceCacheSizeChars": 15994176,
-  "priceCacheFirst500Chars": "{\"version\":1,\"createdAt\":\"2026-12-07T01:29:50+0100\",\"priceGuides\":[{\"idProduct\":271439,\"idCategory\":52,\"avg\":171.75,\"low\":120,\"trend\":187.12,\"avg1\":null,\"avg7\":null,\"avg30\":null,\"avg-holo\":null,\"low-holo\":null,\"trend-holo\":3.93,\"avg1-holo\":null,\"avg7-holo\":null,\"avg30-holo\":null},{\"idProduct\":271440,\"idCategory\":53,\"avg\":2103,\"low\":3600,\"trend\":2239.24,\"avg1\":null,\"avg7\":null,\"avg30\":null,\"avg-holo\":null,\"low-holo\":null,\"trend-holo\":178.28,\"avg1-holo\":null,\"avg7-holo\":null,\"avg30-holo\":null},{\"i",
+  "priceCacheSizeChars": 15995716,
+  "priceCacheFirst500Chars": "{\"version\":1,\"createdAt\":\"2026-12-08T01:23:53+0100\",\"priceGuides\":[{\"idProduct\":271439,\"idCategory\":52,\"avg\":171.75,\"low\":120,\"trend\":187.12,\"avg1\":null,\"avg7\":null,\"avg30\":null,\"avg-holo\":null,\"low-holo\":null,\"trend-holo\":3.93,\"avg1-holo\":null,\"avg7-holo\":null,\"avg30-holo\":null},{\"idProduct\":271440,\"idCategory\":53,\"avg\":2103,\"low\":3600,\"trend\":2239.24,\"avg1\":null,\"avg7\":null,\"avg30\":null,\"avg-holo\":null,\"low-holo\":null,\"trend-holo\":178.28,\"avg1-holo\":null,\"avg7-holo\":null,\"avg30-holo\":null},{\"i",
   "matchTypes": {
     "verified-delta-reign-product": 130,
     "unmatched": 8290,
     "verified-30th-product": 199,
-    "mapped-expansion+unique-prefix-name": 9705,
+    "mapped-expansion+unique-prefix-name": 9701,
     "mapped-expansion+unique-name": 1678,
-    "ambiguous-prefix-name-in-expansion": 611,
+    "ambiguous-prefix-name-in-expansion": 615,
     "ambiguous-name-in-expansion": 179
   },
   "setMappingCandidates": "cardmarket_set_mapping_candidates.csv",
